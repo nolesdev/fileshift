@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FileShift</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>FileShift 🔄</h1>
+        <div id="dropzone" class="dropzone">
+            Drag & Drop files here or click to upload
+            <input type="file" id="fileInput" style="display: none;">
+        </div>
+        <div class="controls">
+            <select id="formatSelect">
+                <option value="pdf">PDF</option>
+                <option value="html">HTML</option>
+                <option value="json">JSON</option>
+                <option value="csv">CSV</option>
+                <option value="webp">WebP</option>
+            </select>
+            <button id="convertBtn">Convert</button>
+        </div>
+        <div id="status"></div>
+    </div>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
